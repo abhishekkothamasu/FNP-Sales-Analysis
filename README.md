@@ -27,8 +27,6 @@ The dashboard visualizes key sales metrics and insights to help understand perfo
 
 - Microsoft Excel 2016 or later recommended.
 
-
-
 ## Author
 
-Created by [ThandavaKrishna999](https://github.com/ThandavaKrishna999).
+Created by [AbhishekKothamasu](https://github.com/AbhishekKothamasu).
